@@ -79,6 +79,14 @@ Give the pretest at the end of a session when you can, so the deepening runs bef
 3. In chat, **2–4 lines**: what it is, how to work (read alone, on paper, as many sessions as
    needed; §3 is the next stage, self-check), the **primary source** to read alongside, and the **absolute link** (`file:///` + this
    repo's path on this device) so it opens in one click. Open it with a CLI command if possible.
+   **Never a hosted page.** The artifact is always the plain HTML file from the repo, opened in the
+   learner's own browser without the assistant: never publish it with an artifact or page-hosting
+   tool (e.g. a claude.ai Artifact), in any session, even when asked to "open" or "show" it. When the
+   session cannot reach the learner's device (a cloud session): say so in one line, commit and push
+   the page, and hand it over as one file — the page with the shared stylesheet and scripts inlined —
+   attached in chat or sent through the learner's usual channel; on their device it also opens from
+   the repo after a pull. *Why:* a hosted page needs the assistant's account and connection to open,
+   and assistants kept defaulting to it.
 4. Hub: "issued YYYY-MM-DD", stage `theory`; plan status; log; commit.
 
 ## theory session
