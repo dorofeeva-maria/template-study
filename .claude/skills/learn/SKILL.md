@@ -55,7 +55,7 @@ Throughout: every longer wait opens with the pause menu (RULES.md › Waits).
    in work, newest first, in one short message, then take them in that order; as much as fits
    the session, the rest next time:
    - `pretest` with a prepared artifact and no pretest given → `learn-artifact pretest`;
-     pretest answered and the artifact deepened → `learn-artifact issue`;
+     pretest answered and the artifact clarified → `learn-artifact issue`;
    - `theory` → the learner reads (`learn-artifact` › theory session); when they say it is read
      → stage `self-check`;
    - `self-check` → the learner answers §3 on their own; when they say it is done →
@@ -72,7 +72,7 @@ Throughout: every longer wait opens with the pause menu (RULES.md › Waits).
    - a subtopic will enter the pipeline next (a place frees soon, or one is free) and has no
      artifact → `learn-artifact prepare` for it;
    - the session ends and the newest subtopic in work has a prepared artifact without a pretest →
-     give the pretest at the end of the session, so the deepening runs before the next one;
+     give the pretest at the end of the session, so the clarifying runs before the next one;
    - a gap in `resources.md` touches a subtopic in work or the next one → `learn-sources gap`.
    When a job's report arrives: apply what it proposes (hub, plan, `resources.md`), launch the
    fact-check for a built draft, commit. Tell the learner in one line only if it changes what they
@@ -103,7 +103,7 @@ Done once, when the repo predates this version; tell the learner in one line and
 4. **Sources** — no `resources.md` → `learn-sources build` in the background, seeded with the
    plan's sources and the §4 lists of existing artifacts. Until it returns, nothing in step 7
    depends on it.
-5. **Old artifacts** — an issued artifact without inline citations or a `fact-checked` date →
+5. **Old artifacts** — an issued artifact without source links or a `fact-checked` date →
    run the `learn-artifact` › Fact-check on it in the background; fix what it finds before the
    next pack on that subtopic. Old artifacts keep their inline styles; new ones link
    `artifacts/assets/`.

@@ -2,7 +2,7 @@
    <link rel="stylesheet" href="assets/learn.css">  (from reference/: ../artifacts/assets/learn.css)
    Components: .kicker .sub .lead · .card.point + .num · .key · .warn · .assoc · .primary
  (<div class="primary"><span class="label">…in the page's language…</span>…</div>)
-   · figure/figcaption · .tag · .eq/.frac · ol.q · .ext · sup.cite · .src · .quiz (quiz.js)
+   · figure/figcaption · .tag · .eq/.frac · ol.q · .ext · sup.cite · p.src-line · .src · .quiz (quiz.js)
    · inline SVG diagrams (below) · td.ctr */
 :root{
   color-scheme: light dark;
@@ -63,6 +63,7 @@ ol.q{padding-left:22px} ol.q li{margin:.5em 0}
 sup.cite{font-size:.7em;line-height:0}
 sup.cite a{text-decoration:none;padding:0 1px}
 .src{font-size:15px} .src li{margin:.5em 0}
+.src-line{font-size:13px;color:var(--muted);margin:6px 0 0}
 td.ctr,th.ctr{text-align:center}
 /* Inline SVG diagrams: colours come from the variables, so they follow the dark theme.
    Lines: .ax (axes) .ln (main) .thin .dash · .c1 .c2 .c3 (accent strokes) · points: .dot1 .dot

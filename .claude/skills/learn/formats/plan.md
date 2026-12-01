@@ -45,7 +45,7 @@ prepared/issued, sessions against the limit, decisions.
   learner repeats them.
 - **Project:** yes/no; what it is.
 - **Timer:** yes/no; starting measure and target.
-- **Artifact palette:** channels that fit the subject (prose · tables · diagrams/timelines ·
+- **Artifact palette:** channels that fit the subject; each idea in an artifact uses the one that shows it best (prose · tables · diagrams/timelines ·
   images · embedded audio · embedded video · interactive/code · quizzes).
 - **In work:** how many subtopics at once (default 3).
 - **Limit per subtopic:** sessions (default 4); RULES.md › The pipeline.

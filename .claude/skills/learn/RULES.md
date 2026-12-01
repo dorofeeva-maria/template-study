@@ -16,7 +16,7 @@ the skills and formats.
 - **Topic (M)** — a large section of the subject, numbered within it (1, 2, 3…).
 - **Subtopic (M.K)** — the atomic unit of mastery: one narrow theme, taken through the full cycle.
   On request a subtopic is **replaced by several smaller ones**, never nested.
-- **Item** — the smallest trainable unit: one paragraph of the artifact's §2 = one row of the
+- **Item** — the smallest trainable unit: one section of the artifact's §2 = one row of the
   counter (§2.N).
 - **Pack** — as many tasks as the learner does in ~20–30 minutes, all on **one** subtopic. A
   **regular** pack covers the whole subtopic (items weighted by their score); an **extra** pack
@@ -35,7 +35,7 @@ the skills and formats.
 - **In work** — the subtopics being studied at the same time (at most the plan's `In work`
   count, default 3), each at its own stage. See › The pipeline.
 - **Pretest** — cold questions on a subtopic's artifact before the learner reads it; not scored.
-  Shows where the artifact must explain more.
+  Shows where the artifact must explain better (clearer, not longer).
 - **Study day** — one calendar day of study, however many conversations it has.
 
 ## Stages of a subtopic
@@ -46,7 +46,7 @@ language; the meaning is this list):
 | Stage | Means | Set by |
 |---|---|---|
 | `not started` | not in work yet (its artifact may be prepared) | setup |
-| `pretest` | in work: pretest given; the artifact is deepened by its result | learn-artifact pretest |
+| `pretest` | in work: pretest given; the artifact is clarified by its result | learn-artifact pretest |
 | `theory` | artifact issued; the learner reads it | learn-artifact issue |
 | `self-check` | artifact read; the learner answers its §3 (questions, quiz, exercises) | learn-artifact |
 | `check` | the theory check is running (may span sessions) | learn-practice |
